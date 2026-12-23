@@ -1,11 +1,11 @@
 modelRoles:
   smol: anthropic/claude-fable-5-2
   plan: openai-codex/gpt-6.1-sol:medium
-  default: anthropic/claude-opus-5-5:high
   backend: anthropic/claude-opus-5-5:high
   frontend: anthropic/claude-sonnet-5-5:high
   testing: openai-codex/gpt-6-astra:medium
   qa: anthropic/claude-opus-5-5:high
+  default: openai-codex/gpt-6.1-sol:high
 retry:
   fallbackOn: usage-limit
   usageAwareFallback: true
@@ -45,3 +45,15 @@ codexResets:
   autoRedeemWeekly: "no"
 update:
   auto: true
+display:
+  usage:
+    items:
+      - turn.time
+      - turn.tokens
+      - turn.cost
+      - request.stamp
+      - request.input
+      - request.output
+      - request.cache
+      - request.ttft
+      - request.rate

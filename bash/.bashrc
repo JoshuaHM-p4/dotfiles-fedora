@@ -35,6 +35,7 @@ unset rc
 # Start of Custom Configurations
 ## Custom Aliases
 alias sourceb='source ~/.bashrc'
+alias myip='hostname -I'
 alias ff='fastfetch'
 alias c='clear'
 alias r='ranger'
